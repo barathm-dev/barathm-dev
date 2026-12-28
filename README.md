@@ -135,11 +135,11 @@ CGPA: 8.13
 - Frontend Development Training
 - Full Stack Development Certification
 
----
+<!-- ---
 
 ## 📊 GitHub Analytics
 
-<!-- <p align="center">
+<p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=barathm-dev&show_icons=true&theme=dark&hide_border=true&title_color=EF4444&icon_color=EF4444" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=barathm-dev&layout=compact&theme=dark&hide_border=true&title_color=EF4444" />
 </p>
