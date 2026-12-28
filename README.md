@@ -139,14 +139,14 @@ CGPA: 8.13
 
 ## 📊 GitHub Analytics
 
-<p align="center">
+<!-- <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=barathm-dev&show_icons=true&theme=dark&hide_border=true&title_color=EF4444&icon_color=EF4444" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=barathm-dev&layout=compact&theme=dark&hide_border=true&title_color=EF4444" />
 </p>
 
 <p align="center">
   <img width="75%" src="https://streak-stats.demolab.com?user=barathm-dev&theme=dark&hide_border=true&ring=EF4444&fire=EF4444&currStreakLabel=EF4444" />
-</p>
+</p> -->
 
 ---
 
