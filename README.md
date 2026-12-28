@@ -38,38 +38,12 @@ I have a foundation in Java Full Stack Development, with hands-on experience in 
 - 🤝 Open to software development opportunities and collaborations
 
 ---
-
 ## 🛠️ Tech Stack & Skills
+<div align="center">
 
-### Programming Languages
+<table border="0" cellspacing="0" cellpadding="0" style="border: none; border-collapse: collapse;"> <tr> <td align="center" width="150" style="border: none; padding: 25px;"> <img src="https://skillicons.dev/icons?i=java" width="55"/><br/><b>Java</b> </td> <td align="center" width="150" style="border: none; padding: 25px;"> <img src="https://skillicons.dev/icons?i=js" width="55"/><br/><b>JavaScript</b> </td> <td align="center" width="150" style="border: none; padding: 25px;"> <img src="https://skillicons.dev/icons?i=html" width="55"/><br/><b>HTML5</b> </td> <td align="center" width="150" style="border: none; padding: 25px;"> <img src="https://skillicons.dev/icons?i=css" width="55"/><br/><b>CSS3</b> </td> </tr> <tr> <td align="center" style="border: none; padding: 25px;"> <img src="https://skillicons.dev/icons?i=react" width="55"/><br/><b>React JS</b> </td> <td align="center" style="border: none; padding: 25px;"> <img src="https://skillicons.dev/icons?i=spring" width="55"/><br/><b>Spring Boot</b> </td> <td align="center" style="border: none; padding: 25px;"> <img src="https://skillicons.dev/icons?i=mysql" width="55"/><br/><b>MySQL</b> </td> <td align="center" style="border: none; padding: 25px;"> <img src="https://skillicons.dev/icons?i=firebase" width="55"/><br/><b>Firebase</b> </td> </tr> <tr> <td align="center" style="border: none; padding: 25px;"> <img src="https://skillicons.dev/icons?i=git" width="55"/><br/><b>Git</b> </td> <td align="center" style="border: none; padding: 25px;"> <img src="https://skillicons.dev/icons?i=github" width="55"/><br/><b>GitHub</b> </td> <td align="center" style="border: none; padding: 25px;"> <img src="https://skillicons.dev/icons?i=vscode" width="55"/><br/><b>VS Code</b> </td> <td align="center" style="border: none; padding: 25px;"> <img src="https://skillicons.dev/icons?i=postman" width="55"/><br/><b>Postman</b> </td> </tr> </table>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,js,html,css" />
-</p>
-
-### Frontend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,html,css,js" />
-</p>
-
-### Backend Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring" />
-</p>
-
-### Database & Backend Services
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,firebase" />
-</p>
-
-### Tools & Technologies
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma" />
-</p>
+</div>
 
 ---
 
